@@ -1,0 +1,21 @@
+{
+  "name": "WLBC Bethel — Omadino",
+  "short_name": "WLBC Bethel",
+  "description": "Word of Life Bible Church, Bethel Branch, Omadino, Delta State. Daily devotions, service times and church updates.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1330",
+  "theme_color": "#0A1330",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Daily Devotion", "url": "devotions.html" },
+    { "name": "Service Times", "url": "services.html" },
+    { "name": "Plan Your Visit", "url": "contact.html" }
+  ]
+}
